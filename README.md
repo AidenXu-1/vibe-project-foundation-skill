@@ -2,17 +2,23 @@
 
 给从零开始、需要长期维护的软件项目搭地基。把你已经说清的使用场景、验收办法和下一步留在项目里，换一次对话，下一位助手也能接着做。
 
-[下载 v1.2.0 安装包](https://github.com/AidenXu-1/vibe-project-foundation-skill/releases/download/v1.2.0/vibe-project-foundation-v1.2.0.zip) · [版本说明](https://github.com/AidenXu-1/vibe-project-foundation-skill/releases/tag/v1.2.0)
+[下载 v1.3.0 安装包](https://github.com/AidenXu-1/vibe-project-foundation-skill/releases/download/v1.3.0/vibe-project-foundation-v1.3.0.zip) · [版本说明](https://github.com/AidenXu-1/vibe-project-foundation-skill/releases/tag/v1.3.0)
+
+## v1.3.0 有什么变化
+
+[日常工作约定](templates/docs/agent-guide.md)从 1,091 个字符减到 486 个。AI 可以自行选择实现和排查方法，项目继续记录用户定下的范围、资料保护要求和接班信息。
+
+如果你说“先给我看手机样稿，确认后再接入”，下一位助手就该先交一份能点的预览。遇到窄屏适配，还要实际检查“保存”等关键按钮能否完整显示、能否点到。相关要求放在[界面稿说明](templates/design/ui/README.md)里。
 
 ## 安装到 Codex
 
-解压安装包，将其中的 `vibe-project-foundation` 文件夹放进 `~/.codex/skills/`。安装完成后，在下一轮对话中用 `$vibe-project-foundation` 调用。升级已有安装时，先将旧文件夹移到 Skills 目录外，再放入新版。
+解压安装包，将其中的 `vibe-project-foundation` 文件夹放进 `~/.codex/skills/`。安装完成后，在下一轮对话中用 `$vibe-project-foundation` 调用。升级已有安装时，先将旧文件夹移到 Skills 目录外，再放入新版。新版用于以后新建的项目，已有项目里的工作约定保持原样。
 
 生成项目需要本机可用的 Bash、Python 3 和 Git。本版在 macOS、Python 3.9.6、Git 2.54.0 的环境中实测。
 
 ## 第一次使用
 
-在一个独立的新项目目录中，对 Codex 说：
+在独立的新项目目录里，可以这样向 Codex 提需求。
 
 > 用 $vibe-project-foundation 给我搭一个 Mac 备课夹的地基。我想把讲义关联到一节课，完全退出再打开，从那节课还能找到原讲义。这次先只搭地基。
 
@@ -27,7 +33,7 @@
 
 ## 直接运行生成脚本
 
-如果只需铺设项目文件，也可以在终端运行：
+如果只需铺设项目文件，可以在终端运行下面的命令。
 
 ```bash
 bash ~/.codex/skills/vibe-project-foundation/scaffold.sh ~/Projects/备课夹 "备课夹" "按课程保存和找回讲义"
